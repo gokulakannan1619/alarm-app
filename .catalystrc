@@ -1,0 +1,44 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "20529000000014019",
+      "name": "Digital-Alarm-Clock",
+      "domain": {
+        "id": "50034328521",
+        "name": "digital-alarm-clock-60047114567.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60047114567",
+          "name": "Development",
+          "type": 3,
+          "env_status": "Active",
+          "project_details": {
+            "project_name": "Digital-Alarm-Clock",
+            "id": "20529000000014019",
+            "project_type": "Live"
+          },
+          "is_default": true,
+          "action_required": false
+        }
+      ]
+    }
+  ],
+  "features": {
+    "client": {
+      "source": "dist",
+      "index_file": "index.html"
+    }
+  }
+}

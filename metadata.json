@@ -1,0 +1,5 @@
+{
+  "name": "React Digital Alarm Clock",
+  "description": "A simple and beautifully designed digital alarm clock application built with React, TypeScript, and Tailwind CSS. Set an alarm, see the current time, and wake up on schedule.",
+  "requestFramePermissions": []
+}

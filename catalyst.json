@@ -1,0 +1,11 @@
+{
+  "project_name": "react-digital-alarm-clock",
+  "project_id": "20529000000014019",
+  "client": {
+    "source": "dist",
+    "index_file": "index.html"
+  }
+}
+
+
+
